@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Madhan Portfolio</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <meta name="description" content="Madhan S — Python & Full Stack developer. Portfolio showcasing projects and skills.">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg sticky-top navbar-dark"
+     style="background:linear-gradient(to right, rgb(126, 66, 107),rgb(222, 56, 219));">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-warning fs-3" href="#">PORTFOLIO</a>
+
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto gap-3">
+        <li class="nav-item"><a class="nav-link" href="#homee">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projectpage">Project</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skillss">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#About">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#Contacts">Contact</a></li>
+        <li class="nav-item">
+          <a href="./Madhan-s-FlowCV-Resume.pdf" download class="btn btn-danger btn-sm">Resume</a>
+        </li>
+        <li class="nav-item">
+       <button id="darkToggle" class="btn btn-outline-light btn-sm">
+        🌙 Dark
+       </button>
+    </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<section id="homee" class="container py-5"> <br><br>
+  <div class="row align-items-center text-center text-lg-start">
+    <div class="col-lg-6">
+      <h1 class="display-4 fw-bold text-primary">Hi! 👋</h1>
+      <h2>I'm MADHAN S</h2>
+      <h3 class="change"><span></span></h3>
+
+      <p class="fs-5">
+        I am an aspiring Python Developer and Web Developer with a strong passion for building real world applications
+        and learning new technologies. I am a motivated fresher with a solid foundation in Python programming and web
+        development.
+       </p>
+
+      <a href="#About" class="btn btn-primary me-2">About Me</a>
+      <a href="#Contacts" class="btn btn-outline-dark">Hire Me</a>
+
+      <div class="mt-4 fs-3">
+        <a href="https://www.linkedin.com/in/madhan-sundharamoorthi-53a447397/" class="me-3"><i class="fab fa-linkedin"></i></a>
+        <a href="https://github.com/madhan7633"><i class="fab fa-github"></i></a>
+      </div>
+    </div>
+
+    <div class="col-lg-6 text-center mt-4 mt-lg-0">
+      <img src="./madhan.jpeg" class="img-fluid hero-img">
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projectpage" class="container py-5"><br><br>
+  <h1 class="text-center mb-5 text-decoration-underline">PROJECTS</h1>
+
+  <div class="row g-4">
+    <div class="col-md-6">
+      <div class="card shadow-lg h-100">
+        <div class="card-body">
+          <h3 class="card-title text-center">Portfolio Website 🗂️</h3>
+          <p class="card-text">
+            This project is a personal portfolio website created using HTML and CSS. It showcases my skills, projects,
+            and contact details in a clean and responsive design. The main goal of this project is to build a
+            professional online presence and improve my front-end development skills.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-6">
+      <div class="card shadow-lg h-100">
+        <div class="card-body">
+          <h3 class="card-title text-center">Food Ordering System  🗂️</h3>
+          <p class="card-text">
+            This project is a Food Ordering System built using Python. It includes features like menu display, order
+            selection, bill calculation, and discount offers. The objective of this project is to practice logical
+            thinking, loops, and conditional statements while creating a real-world application.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skillss" class="container py-5"> <br> <br>
+  <h1 class="text-center mb-5 text-decoration-underline">SKILLS</h1>
+
+  <div class="row g-5">
+    <div class="col-md-6">
+      <h3 class="text-center">Backend</h3>
+      <p>Python</p>
+      <div class="progress mb-3">
+        <div class="progress-bar bg-success" data-percent="90">90%</div>
+      </div>
+
+      <p>MySQL</p>
+      <div class="progress mb-3">
+        <div class="progress-bar bg-info" data-percent="85">85%</div>
+      </div>
+      <p>Django</p>
+      <div class="progress mb-3">
+        <div class="progress-bar bg-danger" data-percent="75">75%</div>
+      </div>
+    </div>
+
+    <div class="col-md-6">
+      <h3 class="text-center">Frontend</h3>
+      <p>HTML</p>
+      <div class="progress mb-3">
+        <div class="progress-bar bg-warning" data-percent="95">95%</div>
+      </div>
+
+      <p>CSS</p>
+      <div class="progress mb-3">
+        <div class="progress-bar bg-danger" data-percent="93">93%</div>
+      </div>
+
+      <p>JavaScript</p>
+      <div class="progress mb-3">
+        <div class="progress-bar bg-danger" data-percent="80">80%</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ABOUT ================= -->
+<section id="About" class="container py-5 "> <br><br>
+  <h1 class="text-center mb-4 text-decoration-underline " >About Me</h1>
+
+  <div class="card shadow-lg p-4 ">
+    <p class="fs-5 ">
+       I am Madhan, a BCA graduate with formal training in Python Full Stack Development from Login360. I have practical experience in developing web applications using both frontend and backend technologies. <br> <br>
+
+       My skill set includes Python, Django, HTML, CSS, Bootstrap,  JavaScript, and MySQL, with a strong understanding of  Object-Oriented Programming and relational databases. I focus on  writing clear, maintainable code and building applications that are  efficient and user-centric. <br> <br>
+
+       I am seeking an entry-level role where I can contribute to  development projects, strengthen my technical expertise, and grow  professionally within a structured and collaborative work  environment.
+  
+    </p>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="Contacts" class="container py-5"> <br><br>
+  <h1 class="text-center mb-4 text-decoration-underline">Contact</h1>
+
+  <div class="row g-4">
+    <div class="col-md-6">
+      <form class="card p-4 shadow-lg">
+        <input class="form-control mb-3" placeholder="Name">
+        <input class="form-control mb-3" placeholder="Email">
+        <textarea class="form-control mb-3" placeholder="Message"></textarea>
+        <button class="btn btn-primary">Submit</button>
+      </form>
+    </div>
+
+    <div class="col-md-6 text-center">
+      <img src="./job-interview-conversation-hr-manager-and-job-candidate-meeting-for-interview-illustration-flat-vector.jpg" class="img-fluid rounded">
+    </div>
+  </div>
+  
+
+<section class="container my-5">
+  <div class="row g-4 justify-content-center">
+
+    <!-- Location -->
+    <div class="col-lg-3 col-md-6">
+      <div class="contact-card text-center">
+        <h3>Location <i class="fa-solid fa-location-dot ms-2"></i></h3>
+        <p class="mt-3">
+            <a href="https://maps.app.goo.gl/AtAnQ3xmjDT2f4wg7">
+          📍 15/273, Srinivasa Nagar Extension,<br>
+          Murugu Nagar, Velachery,<br>
+          Chennai, Tamil Nadu 600042</a>
+        </p>
+      </div>
+    </div>
+
+    <!-- Email -->
+    <div class="col-lg-3 col-md-6">
+      <div class="contact-card text-center">
+        <h3>E-mail <i class="fa-solid fa-envelope ms-2"></i></h3>
+        <a href="mailto:madhansundharamoorthi73@gmail.com" class="d-block mt-4">
+          madhansundharamoorthi73@gmail.com
+        </a>
+      </div>
+    </div>
+
+    <!-- Phone -->
+    <div class="col-lg-3 col-md-6">
+      <div class="contact-card text-center">
+        <h3>Phone <i class="fa-solid fa-phone ms-2"></i></h3>
+        <a href="tel:+91956682849" class="d-block mt-4">
+          📞 call: 956682849
+        </a>
+      </div>
+    </div>
+
+    <!-- Community -->
+    <div class="col-lg-3 col-md-6">
+      <div class="contact-card text-center">
+        <h3>Community <i class="fa-solid fa-people-group ms-2"></i></h3>
+        <div class="social-icons mt-4">
+          <a href="https://www.linkedin.com/in/madhan-sundharamoorthi-53a447397/"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://github.com/madhan7633"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+  // rotating job titles
+  (function(){
+    const words = ['PYTHON DEVELOPER','FULL STACK DEVELOPER','CREATIVE DESIGNER'];
+    const changeSpan = document.querySelector('.change span');
+    if(changeSpan){
+      let idx = 0;
+      changeSpan.textContent = words[0];
+      setInterval(()=>{ idx = (idx+1) % words.length; changeSpan.textContent = words[idx]; }, 2600);
+    }
+
+    // animate skill bars when skills section visible
+    const skillsSection = document.querySelector('#skillss');
+    const bars = document.querySelectorAll('.progress-bar');
+    if(skillsSection && bars.length){
+      const obs = new IntersectionObserver((entries, observer)=>{
+        entries.forEach(entry=>{
+          if(entry.isIntersecting){
+            bars.forEach(bar=>{
+              const p = bar.dataset.percent || bar.textContent.replace('%','');
+              bar.style.width = p + '%';
+            });
+            observer.disconnect();
+          }
+        });
+      },{threshold:0.25});
+      obs.observe(skillsSection);
+    }
+  })();
+  // dark mode toggle
+  const toggleBtn = document.getElementById("darkToggle");
+
+  toggleBtn.addEventListener("click", () => {
+    document.body.classList.toggle("dark-mode");
+
+    if(document.body.classList.contains("dark-mode")){
+      toggleBtn.innerHTML = "☀️ Light";
+      localStorage.setItem("theme","dark");
+    }else{
+      toggleBtn.innerHTML = "🌙 Dark";
+      localStorage.setItem("theme","light");
+    }
+  });
+
+  // Remember theme
+  if(localStorage.getItem("theme") === "dark"){
+    document.body.classList.add("dark-mode");
+    toggleBtn.innerHTML = "☀️ Light";
+  }
+</script>
+
+</body>
+</html>
